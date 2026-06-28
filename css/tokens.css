@@ -1,0 +1,32 @@
+:root {
+  --bg:       #f5f3ef;
+  --surface:  #ffffff;
+  --ink:      #1a1a18;
+  --ink2:     #5a5a54;
+  --ink3:     #9a9a90;
+  --accent:   #c8a97e;
+  --accent2:  #8c6d46;
+  --rim:      #e0ddd6;
+  --danger:   #c0392b;
+
+  --ff-display: 'Cormorant', Georgia, serif;
+  --ff-body:    'Inter', system-ui, sans-serif;
+
+  --text-xs:   11px;
+  --text-sm:   13px;
+  --text-base: 15px;
+  --text-lg:   18px;
+  --text-xl:   24px;
+  --text-2xl:  32px;
+  --text-3xl:  clamp(40px, 6vw, 72px);
+
+  --r-sm:  4px;
+  --r:     8px;
+  --r-lg:  14px;
+
+  --nav-h: 60px;
+  --max-w: 1200px;
+  --pad:   clamp(16px, 4vw, 48px);
+
+  --ease: cubic-bezier(.4,0,.2,1);
+}

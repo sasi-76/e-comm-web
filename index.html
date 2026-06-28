@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Forma — Minimal design objects for considered living">
+<title>Forma — Design Objects</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="#/" class="nav-logo" data-link>Forma</a>
+  <div class="nav-links">
+    <a href="#/" data-link class="nav-link">Shop</a>
+    <a href="#/about" data-link class="nav-link">About</a>
+    <a href="#/cart" data-link class="nav-link cart-link">
+      Cart <span class="cart-badge" id="cart-count">0</span>
+    </a>
+  </div>
+</nav>
+
+<main id="app"></main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="footer-brand">Forma</span>
+    <span class="footer-copy">© 2026 — Objects for considered living</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/components.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/router.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
